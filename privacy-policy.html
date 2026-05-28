@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShiftPay – Privacy Policy</title>
+  <style>
+    :root {
+      --primary: #1A6B4E;
+      --bg: #f8fdf9;
+      --text: #1a1a1a;
+      --muted: #555;
+      --border: #d4e8db;
+      --card: #ffffff;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      padding: 0 16px 64px;
+    }
+
+    header {
+      background: var(--primary);
+      color: #fff;
+      padding: 48px 24px 36px;
+      text-align: center;
+      margin: 0 -16px 40px;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      letter-spacing: -0.5px;
+    }
+
+    header p {
+      margin-top: 8px;
+      opacity: 0.85;
+      font-size: 0.95rem;
+    }
+
+    .container {
+      max-width: 740px;
+      margin: 0 auto;
+    }
+
+    .last-updated {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 32px;
+      border-left: 3px solid var(--primary);
+      padding-left: 12px;
+    }
+
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px 28px 24px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 12px;
+    }
+
+    p { margin-bottom: 10px; color: var(--text); }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      padding-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    a { color: var(--primary); text-decoration: none; border-bottom: 1px solid var(--border); }
+    a:hover { border-color: var(--primary); }
+
+    .highlight {
+      background: #e8f5ed;
+      border-left: 4px solid var(--primary);
+      border-radius: 0 8px 8px 0;
+      padding: 14px 16px;
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 48px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>ShiftPay</h1>
+  <p>Privacy Policy</p>
+</header>
+
+<div class="container">
+
+  <p class="last-updated">Last updated: April 14, 2026</p>
+
+  <section>
+    <h2>Overview</h2>
+    <div class="highlight">
+      ShiftPay is a free shift and overtime pay calculator. All calculations
+      happen entirely on your device. If you choose to sign in with Google,
+      some account data is stored to enable cloud sync — this is always optional.
+    </div>
+    <p>
+      ShiftPay is designed for nurses, healthcare workers, and other shift
+      workers across Canada and the United States. This policy explains what
+      data is collected and how it is used.
+    </p>
+  </section>
+
+  <section>
+    <h2>Data We Collect</h2>
+    <p><strong>Without signing in</strong> — ShiftPay collects no personal data.
+    All inputs (pay rates, hours, jurisdiction) are processed locally on your
+    device and are never transmitted.</p>
+    <p><strong>When you sign in with Google (optional)</strong> — We collect
+    and store the following to enable cloud sync:</p>
+    <ul>
+      <li>Your Google account name and email address (for display only)</li>
+      <li>Your Google profile photo URL</li>
+      <li>Your calculation history (jurisdiction, hours, pay amount)</li>
+      <li>Your saved rate presets (name, hourly rate, differentials)</li>
+    </ul>
+    <p>This data is stored in <strong>Google Firestore</strong> (a Google Cloud
+    database) and is linked to your Google account UID. It is never sold or
+    shared with any third party.</p>
+    <p>You can delete your account data at any time by contacting us at
+    <a href="mailto:privacy@senthapps.com">privacy@senthapps.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>Advertising (Google AdMob)</h2>
+    <p>
+      ShiftPay displays ads served by <strong>Google AdMob</strong>. To serve
+      relevant ads, Google's Mobile Ads SDK may automatically collect:
+    </p>
+    <ul>
+      <li>Advertising ID (resettable device identifier)</li>
+      <li>Device information (make, model, OS version)</li>
+      <li>IP address (used to infer general location for ad targeting)</li>
+      <li>App interaction data and diagnostics</li>
+    </ul>
+    <p>
+      This data is collected and processed by Google under their own privacy
+      policy. You can review it at:
+      <a href="https://policies.google.com/privacy" target="_blank">
+        policies.google.com/privacy
+      </a>
+    </p>
+    <p>
+      You can opt out of personalised advertising at any time via your device
+      settings: <strong>Settings → Google → Ads → Delete advertising ID</strong>
+      (Android 12+) or <strong>Opt out of Ads Personalisation</strong>
+      (older Android).
+    </p>
+  </section>
+
+  <section>
+    <h2>Google Sign-In &amp; Firebase</h2>
+    <p>
+      ShiftPay offers an <strong>optional</strong> Google Sign-In feature
+      powered by <strong>Firebase Authentication</strong>. When you sign in:
+    </p>
+    <ul>
+      <li>Firebase Auth stores your Google UID, display name, and email to
+          identify your account</li>
+      <li>Your history and presets are stored in <strong>Google Firestore</strong>
+          under your account, accessible only to you</li>
+      <li>Signing out removes all locally cached data from your device</li>
+    </ul>
+    <p>
+      Firebase is a Google service. Its privacy policy applies:
+      <a href="https://firebase.google.com/support/privacy" target="_blank">
+        firebase.google.com/support/privacy
+      </a>
+    </p>
+    <p>
+      Sign-in is entirely optional. The app works fully without an account.
+    </p>
+  </section>
+
+  <section>
+    <h2>Local Storage</h2>
+    <p>
+      ShiftPay uses a local SQLite database (Room) to store your calculation
+      history and rate presets on-device. If you are not signed in, this data
+      stays only on your device and is never transmitted. It can be cleared
+      at any time by signing out or uninstalling the app.
+    </p>
+  </section>
+
+  <section>
+    <h2>Children's Privacy</h2>
+    <p>
+      ShiftPay is intended for adults (healthcare workers and shift employees).
+      We do not knowingly collect any information from children under the age
+      of 13. The app is rated for general audiences and does not contain
+      content directed at children.
+    </p>
+  </section>
+
+  <section>
+    <h2>Third-Party Services</h2>
+    <p>ShiftPay integrates the following third-party SDKs:</p>
+    <ul>
+      <li><strong>Google AdMob</strong> — displays ads (see Advertising section above)</li>
+      <li><strong>Firebase Authentication</strong> — optional Google Sign-In</li>
+      <li><strong>Google Firestore</strong> — optional cloud storage for signed-in users</li>
+    </ul>
+    <p>
+      We do not integrate Facebook, Crashlytics, or any analytics/crash
+      reporting services.
+    </p>
+  </section>
+
+  <section>
+    <h2>Your Rights</h2>
+    <p>
+      <strong>Without an account:</strong> ShiftPay collects no personal data,
+      so there is nothing to access, correct, or delete on our end.
+    </p>
+    <p>
+      <strong>With an account:</strong> You may request deletion of all your
+      cloud-stored data (history, presets, and account info) by emailing
+      <a href="mailto:privacy@senthapps.com">privacy@senthapps.com</a>.
+      We will permanently delete your Firestore data within 30 days.
+    </p>
+    <p>
+      For data collected by Google AdMob, refer to Google's privacy tools at
+      <a href="https://myaccount.google.com" target="_blank">myaccount.google.com</a>.
+    </p>
+  </section>
+
+  <section>
+    <h2>Changes to This Policy</h2>
+    <p>
+      We may update this policy if the app's features change. Any updates will
+      be posted on this page with a revised "Last updated" date.
+      Continued use of the app after changes constitutes acceptance of the
+      updated policy.
+    </p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>
+      If you have questions about this privacy policy, please contact us at:<br/>
+      <strong>📧 <a href="mailto:privacy@senthapps.com">privacy@senthapps.com</a></strong>
+    </p>
+  </section>
+
+</div>
+
+<footer>
+  &copy; 2026 Senthapps. ShiftPay is not a financial or legal advisor.
+  All pay calculations are estimates only.<br/>
+  <a href="https://kabi10.github.io/NurseShiftPay-privacy/privacy-policy.html" style="font-size:0.8rem;">https://kabi10.github.io/NurseShiftPay-privacy/privacy-policy.html</a>
+</footer>
+
+</body>
+</html>
