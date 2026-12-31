@@ -114,7 +114,7 @@
 
 <div class="container">
 
-  <p class="last-updated">Last updated: April 14, 2026</p>
+  <p class="last-updated">Last updated: December 30, 2026</p>
 
   <section>
     <h2>Overview</h2>
@@ -132,49 +132,32 @@
 
   <section>
     <h2>Data We Collect</h2>
-    <p><strong>Without signing in</strong> — ShiftPay collects no personal data.
-    All inputs (pay rates, hours, jurisdiction) are processed locally on your
-    device and are never transmitted.</p>
+    <p><strong>Without signing in</strong> — your pay rates, hours, pay amounts,
+    notes and saved shifts stay on your device and are never sent to us.</p>
+    <p><strong>App usage (with or without signing in)</strong> — Firebase Analytics
+    collects usage data to help us improve the app: which features are used, the
+    location rule set chosen (for example "BC"), the type of shift (for example
+    "night"), an app instance identifier, device model, language and approximate
+    region. It does not receive your pay, your hours, your name or your notes, and
+    the app does not use the advertising ID.</p>
+    <p><strong>Exchange rates</strong> — the app downloads public exchange rates once a day
+    from open.er-api.com. No shift or account information is included in the request.</p>
     <p><strong>When you sign in with Google (optional)</strong> — We collect
     and store the following to enable cloud sync:</p>
     <ul>
       <li>Your Google account name and email address (for display only)</li>
       <li>Your Google profile photo URL</li>
-      <li>Your calculation history (jurisdiction, hours, pay amount)</li>
-      <li>Your saved rate presets (name, hourly rate, differentials)</li>
+      <li>Your saved shifts (date, location, hours, pay, breaks, employer name, notes, tags, rating, mood, and actual pay if you enter it)</li>
+      <li>Your saved rate presets (name, hourly rate, differentials, overtime settings, payroll contact and notes)</li>
+      <li>Your custom tax rules</li>
     </ul>
     <p>This data is stored in <strong>Google Firestore</strong> (a Google Cloud
     database) and is linked to your Google account UID. It is never sold or
     shared with any third party.</p>
-    <p>You can delete your account data at any time by contacting us at
+    <p>Please do not write patient information in notes.</p>
+    <p>You can delete your account data at any time via the in-app Account
+    panel or by contacting us at
     <a href="mailto:privacy@senthapps.com">privacy@senthapps.com</a>.</p>
-  </section>
-
-  <section>
-    <h2>Advertising (Google AdMob)</h2>
-    <p>
-      ShiftPay displays ads served by <strong>Google AdMob</strong>. To serve
-      relevant ads, Google's Mobile Ads SDK may automatically collect:
-    </p>
-    <ul>
-      <li>Advertising ID (resettable device identifier)</li>
-      <li>Device information (make, model, OS version)</li>
-      <li>IP address (used to infer general location for ad targeting)</li>
-      <li>App interaction data and diagnostics</li>
-    </ul>
-    <p>
-      This data is collected and processed by Google under their own privacy
-      policy. You can review it at:
-      <a href="https://policies.google.com/privacy" target="_blank">
-        policies.google.com/privacy
-      </a>
-    </p>
-    <p>
-      You can opt out of personalised advertising at any time via your device
-      settings: <strong>Settings → Google → Ads → Delete advertising ID</strong>
-      (Android 12+) or <strong>Opt out of Ads Personalisation</strong>
-      (older Android).
-    </p>
   </section>
 
   <section>
@@ -206,8 +189,12 @@
     <p>
       ShiftPay uses a local SQLite database (Room) to store your calculation
       history and rate presets on-device. If you are not signed in, this data
-      stays only on your device and is never transmitted. It can be cleared
-      at any time by signing out or uninstalling the app.
+      stays only on your device and is never transmitted. You can delete
+      shifts in the app at any time, and uninstalling the app removes everything.
+      Signing out first makes sure your shifts, presets and tax rules are saved online,
+      then removes them from the device. Planned shifts, shift templates, emergency
+      contacts and settings are kept only on the device. If Android backup is switched
+      on, Google may keep a copy of app data in your own Google account.
     </p>
   </section>
 
@@ -225,31 +212,43 @@
     <h2>Third-Party Services</h2>
     <p>ShiftPay integrates the following third-party SDKs:</p>
     <ul>
-      <li><strong>Google AdMob</strong> — displays ads (see Advertising section above)</li>
       <li><strong>Firebase Authentication</strong> — optional Google Sign-In</li>
       <li><strong>Google Firestore</strong> — optional cloud storage for signed-in users</li>
+      <li><strong>Google Play Billing</strong> — included but switched off; every feature is free</li>
+      <li><strong>Firebase Analytics</strong> — app usage metrics</li>
     </ul>
     <p>
-      We do not integrate Facebook, Crashlytics, or any analytics/crash
-      reporting services.
+      We do not integrate Facebook or any other third-party analytics services.
+    </p>
+  </section>
+
+  <section>
+    <h2>Account Deletion</h2>
+    <p>
+      You may permanently delete your account and all associated data at any
+      time through the in-app Account panel. This action:
+    </p>
+    <ul>
+      <li>Removes all your data from Google Firestore</li>
+      <li>Clears all local Room database tables</li>
+      <li>Deletes your Firebase Authentication account</li>
+    </ul>
+    <p>
+      This feature is provided to comply with Google Play's data deletion policy.
     </p>
   </section>
 
   <section>
     <h2>Your Rights</h2>
     <p>
-      <strong>Without an account:</strong> ShiftPay collects no personal data,
-      so there is nothing to access, correct, or delete on our end.
+      <strong>Without an account:</strong> your shifts and pay stay on your
+      device, so there is nothing for us to access, correct, or delete.
     </p>
     <p>
       <strong>With an account:</strong> You may request deletion of all your
       cloud-stored data (history, presets, and account info) by emailing
       <a href="mailto:privacy@senthapps.com">privacy@senthapps.com</a>.
       We will permanently delete your Firestore data within 30 days.
-    </p>
-    <p>
-      For data collected by Google AdMob, refer to Google's privacy tools at
-      <a href="https://myaccount.google.com" target="_blank">myaccount.google.com</a>.
     </p>
   </section>
 
@@ -267,7 +266,7 @@
     <h2>Contact</h2>
     <p>
       If you have questions about this privacy policy, please contact us at:<br/>
-      <strong>📧 <a href="mailto:privacy@senthapps.com">privacy@senthapps.com</a></strong>
+      <strong><a href="mailto:privacy@senthapps.com">privacy@senthapps.com</a></strong>
     </p>
   </section>
 
